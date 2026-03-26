@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "7",
 
   // Services
   services: [
@@ -79,9 +79,13 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Mike Depledge", rating: 5, text: "A big thank you to Adam and Sue at konkers for transforming our front and back gardens . Originally we were just going to have a new patio but ended up having five jobs completed! . Our back garden has a nice new patio, large decking area …  ", date: "11 months ago" },
+    { name: "Reshma", rating: 5, text: "Adam and his team did a fantastic job with preparing the ground for planting and then subsequently planted 20 cherry laurel hedge plants and also used bonemeal and fertiliser in the ground.  They then watered the hedges, cleared the area of …  ", date: "4 months ago" },
+    { name: "Anne Pickford", rating: 5, text: "I feel blessed to have found Konkers. Adam and his partner are truly lovely people, hard workers and their prices are very competitive. They rescued my front neglected garden and restored it back to its bare bones, so that I can soon have …  ", date: "8 months ago" },
+    { name: "Tom Everest", rating: 5, text: "Have used Adam and Sue several times for a garden tidy up and they always do a fantastic job. Most recently they also helped with waste removal and was very reasonably priced. Will be using again and would recommend to anyone in the area! ", date: "9 months ago" },
+    { name: "Mike Edwards", rating: 5, text: "Adam and the team are great people to work with. We provide them with their materials and collect their waste. The jobs we’ve seen are very well presented and you can see great care and pride is taken with their work. Would highly recommend ", date: "11 months ago" },
+    { name: "Matchbox Motion", rating: 5, text: "Recently Konkers came to our office in Wateringbury to do a big clear out on our garden area. They did an amazing job and exceeded our expectations at a reasonable price. …  ", date: "2 years ago" },
+    { name: "Sam Brooks", rating: 5, text: "Adam and the team have looked after and maintained my garden for years. Adam has also given me great advice if I have had any queries or concerns and has helped me out with number of situations regarding neighbours' fences/boundaries over …  ", date: "6 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
